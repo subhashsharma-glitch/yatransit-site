@@ -1,6 +1,6 @@
 {
   "title": "UK & Europe Robotaxi Tracker",
-  "lastVerified": "2026-11-30",
+  "lastVerified": "2026-12-07",
   "statuses": [
     {
       "id": "announced",
@@ -70,7 +70,7 @@
           "url": "https://tfl.gov.uk/corporate/transparency/freedom-of-information/foi-request-detail?referenceId=FOI-2055-2627"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "cambridge-connector",
@@ -111,7 +111,7 @@
           "url": "https://www.greatercambridge.org.uk/smart-technology-innovation/connector/timetable-1"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "london-waymo",
@@ -148,7 +148,7 @@
           "url": "https://www.gov.uk/government/news/uk-and-us-deepen-transport-partnership-to-boost-growth-strengthen-aviation-and-back-next-generation-technology"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "london-baidu-lyft",
@@ -185,7 +185,7 @@
           "url": "https://baidu.gcs-web.com/static-files/4806161e-5ae2-44f3-b78f-6febb52a71f7"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "manchester-pony-verne-uber",
@@ -214,7 +214,7 @@
           "url": "https://www.theguardian.com/technology/2026/oct/14/uber-self-driving-robotaxi-trial-manchester"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "london-baidu-uber",
@@ -239,7 +239,7 @@
           "url": "https://www.linkedin.com/posts/uber-com_next-stop-london-baidu-incs-apollo-go-activity-7487794001094291456-Az8e"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "london-pony-uber",
@@ -253,7 +253,7 @@
       "statusText": "Announced 8 Oct 2026",
       "fleet": null,
       "fleetNote": "Not officially stated",
-      "note": "On 8 Oct 2026 Uber announced an expansion of its partnership with Pony.ai to bring Pony.ai’s Gen-7 robotaxis to London. The companies said testing would begin in the coming weeks. They have not said who will own and operate the fleet, or when public rides could start. As of 30 Nov 2026 we have found no confirmation that testing in London has begun. On 14 Oct 2026 Uber and Pony.ai said testing had started in Manchester (listed separately). In its third-quarter results on 18 Nov 2026, Pony.ai said it continues to advance its expansion in London and Manchester, without giving a start date for London testing.",
+      "note": "On 8 Oct 2026 Uber announced an expansion of its partnership with Pony.ai to bring Pony.ai’s Gen-7 robotaxis to London. The companies said testing would begin in the coming weeks. They have not said who will own and operate the fleet, or when public rides could start. As of 7 Dec 2026 we have found no confirmation that testing in London has begun. On 14 Oct 2026 Uber and Pony.ai said testing had started in Manchester (listed separately). In its third-quarter results on 18 Nov 2026, Pony.ai said it continues to advance its expansion in London and Manchester, without giving a start date for London testing.",
       "sources": [
         {
           "label": "Uber on X, 8 Oct 2026",
@@ -268,7 +268,7 @@
           "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "cambridge-nissan-adventure",
@@ -289,7 +289,7 @@
           "url": "https://europe.nissannews.com/en-GB/releases/nissan-launches-autonomous-drive-research-project-to-bring-future-mobility-service-to-uk-streets"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "sunderland-oxa",
@@ -314,7 +314,7 @@
           "url": "https://www.bbc.co.uk/news/articles/cy0dr79x4xeo"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "zagreb-verne",
@@ -328,7 +328,7 @@
       "statusText": "Since 10 Sep 2026 (public rides with an operator on board since 8 Apr 2026)",
       "fleet": null,
       "fleetNote": "Not officially stated",
-      "note": "Paid public rides with an AV operator on board since 8 Apr 2026 (Verne app), also bookable on the Uber app since 19 Aug 2026. On 10 Sep 2026 Verne and Pony.ai began fully driverless test rides for invited passengers on a 22 km route to Zagreb Airport. The public service still has an operator on board. On 13 Oct 2026 Verne’s chief executive told AFP that he hopes to open fully driverless rides to the public next year. Around 20 Oct 2026 Verne’s co-founder and chief executive confirmed to EVwire that Uber has invested in Verne; no amount was disclosed. On 22 Nov 2026 a Verne vehicle was involved in a minor three-car collision in Zagreb; Verne said its car was stopped at traffic lights and was hit indirectly when two other vehicles collided, and that no one was injured. Police confirmed there was only material damage (Jutarnji list). On 25 Nov 2026 Večernji list reported that the City of Zagreb has put out for public consultation an amendment to its traffic regulation decision covering automated vehicles: fully automated vehicles would be allowed on public roads only within the approved operating area of their automated driving system.",
+      "note": "Paid public rides with an AV operator on board since 8 Apr 2026 (Verne app), also bookable on the Uber app since 19 Aug 2026. On 10 Sep 2026 Verne and Pony.ai began fully driverless test rides for invited passengers on a 22 km route to Zagreb Airport. The public service still has an operator on board. On 13 Oct 2026 Verne’s chief executive told AFP that he hopes to open fully driverless rides to the public next year. Around 20 Oct 2026 Verne’s co-founder and chief executive confirmed to EVwire that Uber has invested in Verne; no amount was disclosed. On 22 Nov 2026 a Verne vehicle was involved in a minor three-car collision in Zagreb; Verne said its car was stopped at traffic lights and was hit indirectly when two other vehicles collided, and that no one was injured. Police confirmed there was only material damage (Jutarnji list). On 25 Nov 2026 Večernji list reported that the City of Zagreb has put out for public consultation an amendment to its traffic regulation decision covering automated vehicles: fully automated vehicles would be allowed on public roads only within the approved operating area of their automated driving system. On 3 Dec 2026 tportal, citing Jutarnji list, reported that the city’s proposal would allow fully automated vehicles on public roads where motor traffic is permitted, without limits on particular streets or districts, a maximum number of vehicles or a start date; it said the change is one of the conditions for commercial rides without a safety operator.",
       "sources": [
         {
           "label": "Verne, 8 Apr 2026",
@@ -357,9 +357,13 @@
         {
           "label": "Večernji list, 25 Nov 2026 (Croatian)",
           "url": "https://www.vecernji.hr/zagreb/stizu-nova-pravila-za-robotaksije-u-zagrebu-evo-gdje-ce-smjeti-a-gdje-nece-moci-voziti-2016811"
+        },
+        {
+          "label": "tportal, 3 Dec 2026 (Croatian)",
+          "url": "https://www.tportal.hr/vijesti/clanak/zagreb-mijenja-pravila-za-rimceve-robotaksije-evo-kuda-ce-sve-moci-voziti-20261203"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "hamburg-moia",
@@ -373,7 +377,7 @@
       "statusText": "Since 15 Jul 2026",
       "fleet": "Up to 10",
       "fleetNote": "“Up to ten autonomous MOIA vehicles” (MOIA)",
-      "note": "Since 15 Jul 2026, selected pre-registered residents can book free shared rides in the self-driving ID. Buzz through the MOIA app, with a trained safety operator on board. The initial area covers parts of Winterhude, Barmbek and Wandsbek. On 27 Sep 2026 heise online, citing WirtschaftsWoche, reported that Volkswagen is examining options for MOIA’s future, from new investors to closure, by the end of 2026. On 10 Nov 2026 NAHVERKEHR HAMBURG reported that, in an answer to a CDU question, Hamburg’s Senate said MOIA’s current permit for its on-demand shuttle service in Hamburg runs until the end of 2027 and that MOIA has not yet applied to extend it. We have not seen an official statement from MOIA or Volkswagen on the autonomous service’s future.",
+      "note": "Since 15 Jul 2026, selected pre-registered residents can book free shared rides in the self-driving ID. Buzz through the MOIA app, with a trained safety operator on board. The initial area covers parts of Winterhude, Barmbek and Wandsbek. On 27 Sep 2026 heise online, citing WirtschaftsWoche, reported that Volkswagen is examining options for MOIA’s future, from new investors to closure, by the end of 2026. On 10 Nov 2026 NAHVERKEHR HAMBURG reported that, in an answer to a CDU question, Hamburg’s Senate said MOIA’s current permit for its on-demand shuttle service in Hamburg runs until the end of 2027 and that MOIA has not yet applied to extend it. We have not seen an official statement from MOIA or Volkswagen on the autonomous service’s future. On 3 Dec 2026 MOIA said that more than 1,000 people in Hamburg can now book rides in the self-driving vans and that the circle of users is being widened step by step; it also said the ALIKE project has been extended to the end of June 2027 (NDR; Radio Hamburg, citing dpa).",
       "sources": [
         {
           "label": "MOIA press release, 15 Jul 2026",
@@ -386,9 +390,17 @@
         {
           "label": "NAHVERKEHR HAMBURG, 10 Nov 2026 (German)",
           "url": "https://www.nahverkehrhamburg.de/kurznachrichten-aus-dem-rushhour-newsletter-238-218192/"
+        },
+        {
+          "label": "NDR, 3 Dec 2026 (German)",
+          "url": "https://www.ndr.de/nachrichten/hamburg/autonome-busse-in-hamburg-hochbahn-startet-testfahrten-mit-passagieren,autonomes-fahren-208.html"
+        },
+        {
+          "label": "Radio Hamburg (dpa), 3 Dec 2026 (German)",
+          "url": "https://www.radiohamburg.de/aktuelles/hamburg/Tests-zum-autonomen-Fahren-in-Hamburg-werden-ausgeweitet-id1768728.html"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "furttal-iamo",
@@ -413,7 +425,7 @@
           "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/09/im-furttal-startet-der-passagierbetrieb-mit-selbstfahrenden-fahrzeugen.html"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "oslo-ruter-holo",
@@ -427,7 +439,7 @@
       "statusText": "Paused since 28 Feb 2026",
       "fleet": "6 (planned)",
       "fleetNote": "Six Volkswagen ID. Buzz from autumn 2026 (Ruter); the pilot began in late 2023 with five NIO ES8",
-      "note": "Ruter paused its self-driving pilot from 28 Feb 2026 while new vehicles were brought in. Its project page (updated 19 Oct 2026) still says the service will open to passengers in September 2026, with a safety operator in the driver’s seat. As of 30 Nov 2026 we have found no announcement that it has restarted.",
+      "note": "Ruter paused its self-driving pilot from 28 Feb 2026 while new vehicles were brought in. Its project page (updated 19 Oct 2026) still says the service will open to passengers in September 2026, with a safety operator in the driver’s seat. As of 7 Dec 2026 we have found no announcement that it has restarted.",
       "sources": [
         {
           "label": "Ruter press release, 11 Feb 2026 (Norwegian)",
@@ -438,7 +450,7 @@
           "url": "https://ruter.no/om-oss/prosjekter-og-innovasjon/selvkjoringspiloten"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "drome-beti-weride",
@@ -463,7 +475,7 @@
           "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/on-eprouve-un-sentiment-de-securite-correct-meme-si-ca-fait-bizarre-la-navette-sans-chauffeur-et-autonome-en-derniere-phase-de-test-a-valence-3326813.html"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "berlin-bvg-nowel4",
@@ -477,7 +489,7 @@
       "statusText": "Since Oct 2025; passenger trials delayed (last confirmed Jul 2026)",
       "fleet": "5",
       "fleetNote": "Five VW ID. Buzz AD minibuses (BVG)",
-      "note": "Level 4-capable VW ID. Buzz AD vehicles have been tested on public roads in parts of Spandau, Charlottenburg-Wilmersdorf and Reinickendorf since Oct 2025, with a safety driver on board and no passengers. Free rides for selected test participants were planned for the first half of 2026; in Jul 2026 BVG told dpa it now aims to start passenger operation “bestenfalls noch in diesem Jahr” (at best, later this year). BVG’s project page (checked 30 Nov 2026) says the test phase is running with project-internal user groups; further technical validation is under way before a waiting list opens for external test users, with dates to be announced.",
+      "note": "Level 4-capable VW ID. Buzz AD vehicles have been tested on public roads in parts of Spandau, Charlottenburg-Wilmersdorf and Reinickendorf since Oct 2025, with a safety driver on board and no passengers. Free rides for selected test participants were planned for the first half of 2026; in Jul 2026 BVG told dpa it now aims to start passenger operation “bestenfalls noch in diesem Jahr” (at best, later this year). BVG’s project page (checked 7 Dec 2026) says the test phase is running with project-internal user groups; further technical validation is under way before a waiting list opens for external test users, with dates to be announced.",
       "sources": [
         {
           "label": "BVG: NoWeL4 project page",
@@ -492,7 +504,7 @@
           "url": "https://www.zeit.de/news/2026-07/26/autonome-kleinbusse-verzoegerungen-bei-bvg-projekt"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "eastern-switzerland-amigo",
@@ -517,7 +529,7 @@
           "url": "https://www2.postauto.ch/de/ueber-uns-und-aktuelles/innovation/automatisiertes-fahren/amigo/amigo-news/2026/amigo-projektupdate-herbst-2026"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "hamburg-hochbahn-holon",
@@ -531,7 +543,7 @@
       "statusText": "Test drives since autumn 2025",
       "fleet": null,
       "fleetNote": "Not officially stated; up to 20 vehicles are planned across HOCHBAHN and MOIA in the ALIKE project (HOCHBAHN)",
-      "note": "HOCHBAHN’s HOLON urban minibus (up to 15 passengers) has been on test drives in Hamburg since autumn 2025. HOCHBAHN says its autonomous shuttle is now in test operation on Hamburg’s roads, still without passengers, and that a safety driver will be on board throughout the project. HOCHBAHN says test users will be able to ride from 2026, booking through the hvv switch app. On 19 Oct 2026 HOCHBAHN’s project page still described the shuttles as in test operation without passengers, and we have not found confirmation that passengers have ridden in the HOLON shuttle yet. The KBA’s list of testing approvals includes a Level 4 approval for HOLON GmbH dated 19 May 2026. MOIA’s ID. Buzz service in the same project is listed separately.",
+      "note": "HOCHBAHN’s HOLON urban minibus (up to 15 passengers) has been on test drives in Hamburg since autumn 2025. HOCHBAHN says its autonomous shuttle is now in test operation on Hamburg’s roads, still without passengers, and that a safety driver will be on board throughout the project. HOCHBAHN says test users will be able to ride from 2026, booking through the hvv switch app. On 19 Oct 2026 HOCHBAHN’s project page still described the shuttles as in test operation without passengers, and we have not found confirmation that passengers have ridden in the HOLON shuttle yet. On 3 Dec 2026 HOCHBAHN told NDR that the last of its ten HOLON buses had arrived, that the buses have covered 25,000 test kilometres in Hamburg, and that it has approval to start rides with test groups: if all goes to plan, HOCHBAHN staff will be able to use the service from January 2027, followed by selected passengers. It has not said when members of the public can ride. The KBA’s list of testing approvals includes a Level 4 approval for HOLON GmbH dated 19 May 2026. MOIA’s ID. Buzz service in the same project is listed separately.",
       "sources": [
         {
           "label": "HOCHBAHN press release, 19 Aug 2025 (German)",
@@ -544,9 +556,13 @@
         {
           "label": "KBA list of testing approvals, as of 5 Nov 2026 (German, PDF)",
           "url": "https://www.kba.de/DE/Themen/Typgenehmigung/Autonomes_automatisiertes_Fahren/Erprobungsgenehmigung/dl_liste_erprobungsgenehmigungen.pdf?__blob=publicationFile&v=9"
+        },
+        {
+          "label": "NDR, 3 Dec 2026 (German)",
+          "url": "https://www.ndr.de/nachrichten/hamburg/autonome-busse-in-hamburg-hochbahn-startet-testfahrten-mit-passagieren,autonomes-fahren-208.html"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "munich-uber-autobrains",
@@ -575,7 +591,7 @@
           "url": "https://www.kba.de/DE/Themen/Typgenehmigung/Autonomes_automatisiertes_Fahren/Erprobungsgenehmigung/dl_liste_erprobungsgenehmigungen.pdf?__blob=publicationFile&v=9"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "luxembourg-bolt-pony-stellantis",
@@ -612,7 +628,7 @@
           "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/level-4-robotaxis-take-to-public-roads-in-luxembourg-through-bolt-partnership.html"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "munich-uber-momenta",
@@ -649,7 +665,7 @@
           "url": "https://momenta.ai/en/article/316.html"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "munich-waymo",
@@ -670,7 +686,7 @@
           "url": "https://waymo.com/blog/2026/08/waymo-in-munich"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "germany-tensor-mtz",
@@ -695,7 +711,7 @@
           "url": "https://thenextweb.com/news/tensor-mtz-munich-robotaxis-germany"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "madrid-weride-uber",
@@ -709,7 +725,7 @@
       "statusText": "Announced Jun 2026; national test permit 10 Sep 2026",
       "fleet": "20 (planned)",
       "fleetNote": "Initial phase of twenty vehicles with an in-car vehicle specialist (WeRide)",
-      "note": "WeRide and Uber announced in Jun 2026 a commercial robotaxi pilot in the Madrid region, bookable on the Uber app. On 10 Sep 2026 they said Spain’s Directorate General of Traffic (DGT) had granted a national permit for Level 4 vehicles, allowing mapping, route validation and readiness testing. Commercial operations are expected by the end of 2026. In early Oct 2026 HuffPost Spain and Cadena SER reported that about 20 vans were mapping Alcobendas, Hortaleza and nearby roads in northern Madrid with a person at the wheel and no passengers. On 3 Nov 2026 elEconomista reported that Mutua Madrileña will insure the initial fleet of 20 vehicles, which it said began driving in Madrid in October with a supervising driver in the driver’s seat. The DGT’s public register of automated-vehicle test authorisations, checked on 30 Nov 2026, lists permit FVA-02/2026 for AVOMO CARS (WeRide & Uber) covering 35 robotaxi vehicles at SAE Level 4, nationwide, valid from 4 Sep 2026 to 3 Sep 2028, with no serious incidents reported. That is the number of vehicles authorised for testing, not a confirmed fleet in service. We have not found an official confirmation that automated public-road testing has begun, so this stays at Announced. On 20 Oct 2026 Waymo announced plans for the Madrid region too (listed separately).",
+      "note": "WeRide and Uber announced in Jun 2026 a commercial robotaxi pilot in the Madrid region, bookable on the Uber app. On 10 Sep 2026 they said Spain’s Directorate General of Traffic (DGT) had granted a national permit for Level 4 vehicles, allowing mapping, route validation and readiness testing. Commercial operations are expected by the end of 2026. In early Oct 2026 HuffPost Spain and Cadena SER reported that about 20 vans were mapping Alcobendas, Hortaleza and nearby roads in northern Madrid with a person at the wheel and no passengers. On 3 Nov 2026 elEconomista reported that Mutua Madrileña will insure the initial fleet of 20 vehicles, which it said began driving in Madrid in October with a supervising driver in the driver’s seat. The DGT’s public register of automated-vehicle test authorisations, checked on 7 Dec 2026, lists permit FVA-02/2026 for AVOMO CARS (WeRide & Uber) covering 35 robotaxi vehicles at SAE Level 4, nationwide, valid from 4 Sep 2026 to 3 Sep 2028, with no serious incidents reported. That is the number of vehicles authorised for testing, not a confirmed fleet in service. We have not found an official confirmation that automated public-road testing has begun, so this stays at Announced. On 20 Oct 2026 Waymo announced plans for the Madrid region too (listed separately). On 2 Dec 2026 Expansión reported a DGT official as saying that more than 100 automated vehicles are now testing in Spain under 17 authorisations issued by the DGT.",
       "sources": [
         {
           "label": "WeRide press release, 2 Jun 2026",
@@ -732,11 +748,15 @@
           "url": "https://www.eleconomista.es/banca-finanzas/noticias/14025206/11/26/mutua-madrilena-se-alia-uber-y-weride-para-asegurar-sus-coches-autonomos.html"
         },
         {
-          "label": "DGT register of automated-vehicle test authorisations (Spanish, checked 30 Nov 2026)",
+          "label": "DGT register of automated-vehicle test authorisations (Spanish, checked 7 Dec 2026)",
           "url": "https://www.dgt.es/muevete-con-seguridad/vehiculos-seguros/conduccion-automatizada/marco-pruebas-vehiculos-automatizados/"
+        },
+        {
+          "label": "Expansión, 2 Dec 2026 (Spanish)",
+          "url": "https://www.expansion.com/empresas/motor/2026/12/02/dgt-desvela-hay-100-coches-autonomos-circulando-espana.html"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "madrid-waymo",
@@ -750,7 +770,7 @@
       "statusText": "Announced 20 Oct 2026",
       "fleet": null,
       "fleetNote": "Not officially stated",
-      "note": "On 20 Oct 2026 Waymo announced it is preparing a fully autonomous ride-hailing service in the Madrid region and aims to welcome its first riders in 2027. It said Jaguar I-PACE vehicles would appear in the coming days, starting with manual driving and then validation with trained specialists behind the wheel, initially in areas including Madrid City, Alcobendas and Getafe, under the Directorate General of Traffic (DGT) testing rules. The DGT’s public register of automated-vehicle test authorisations, checked on 30 Nov 2026, lists permit FVA-03/2026 for Waymo covering 62 robotaxi vehicles at SAE Level 4, nationwide, valid from 19 Oct 2026 to 18 Oct 2028, with no serious incidents reported. That is the number of vehicles authorised for testing, not a confirmed fleet in service. Waymo’s Spain FAQ says its vehicles are still in testing and preparation mode with a validation driver behind the wheel and that it is not yet offering rides. We have not found confirmation that automated testing has begun.",
+      "note": "On 20 Oct 2026 Waymo announced it is preparing a fully autonomous ride-hailing service in the Madrid region and aims to welcome its first riders in 2027. It said Jaguar I-PACE vehicles would appear in the coming days, starting with manual driving and then validation with trained specialists behind the wheel, initially in areas including Madrid City, Alcobendas and Getafe, under the Directorate General of Traffic (DGT) testing rules. The DGT’s public register of automated-vehicle test authorisations, checked on 7 Dec 2026, lists permit FVA-03/2026 for Waymo covering 62 robotaxi vehicles at SAE Level 4, nationwide, valid from 19 Oct 2026 to 18 Oct 2028, with no serious incidents reported. That is the number of vehicles authorised for testing, not a confirmed fleet in service. Waymo’s Spain FAQ says its vehicles are still in testing and preparation mode with a validation driver behind the wheel and that it is not yet offering rides. We have not found confirmation that automated testing has begun.",
       "sources": [
         {
           "label": "Waymo blog, 20 Oct 2026",
@@ -761,11 +781,40 @@
           "url": "https://waymo.com/waymo-in-spain/"
         },
         {
-          "label": "DGT register of automated-vehicle test authorisations (Spanish, checked 30 Nov 2026)",
+          "label": "DGT register of automated-vehicle test authorisations (Spanish, checked 7 Dec 2026)",
           "url": "https://www.dgt.es/muevete-con-seguridad/vehiculos-seguros/conduccion-automatizada/marco-pruebas-vehiculos-automatizados/"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "malaga-bolt-pony",
+      "region": "Europe",
+      "place": "Málaga",
+      "country": "Spain",
+      "operator": "Bolt with Pony.ai and the City of Málaga",
+      "type": "Robotaxi (planned)",
+      "status": "announced",
+      "since": "2026-12-02",
+      "statusText": "Announced 2 Dec 2026 (first vehicles expected Q1 2027)",
+      "fleet": null,
+      "fleetNote": "Not officially stated",
+      "note": "On 2 Dec 2026 the City of Málaga, through its Mobility Department, and Bolt announced an agreement to bring a fully autonomous (Level 4) mobility service to the city using Pony.ai’s seventh-generation technology. The first vehicles are expected in the first quarter of 2027. The companies say the launch begins with a preparatory phase (setting up operations and mapping and validating an initial operating area), followed by supervised operation with trained safety operators on board, with the fleet and area expanding gradually towards driverless operation and a commercial passenger service. No date has been given for passenger rides or driverless operation. The project falls under the DGT’s ES-AV programme for automated-vehicle trials; we did not find a Bolt entry in the DGT’s register of test authorisations when we checked on 7 Dec 2026.",
+      "sources": [
+        {
+          "label": "Bolt/Pony.ai announcement, 2 Dec 2026",
+          "url": "https://blog.pony.ai/bolt-brings-fully-autonomous-mobility-solutions-to-malaga/"
+        },
+        {
+          "label": "Bolt blog, 3 Dec 2026",
+          "url": "https://bolt.eu/en/blog/self-driving-malaga/"
+        },
+        {
+          "label": "DGT register of automated-vehicle test authorisations (Spanish, checked 7 Dec 2026)",
+          "url": "https://www.dgt.es/muevete-con-seguridad/vehiculos-seguros/conduccion-automatizada/marco-pruebas-vehiculos-automatizados/"
+        }
+      ],
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "zurich-weride-uber",
@@ -794,7 +843,7 @@
           "url": "https://www.watson.ch/schweiz/auto/219309270-das-zuercher-robotaxi-von-uber-verzoegert-sich"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "helsinki-bolt",
@@ -819,14 +868,39 @@
           "url": "https://zagdaily.com/connected/bolt-plans-driverless-vehicle-pilot-in-helsinki-region-for-2027/"
         }
       ],
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "greater-paris-bolt-stellantis",
+      "region": "Europe",
+      "place": "Greater Paris",
+      "country": "France",
+      "operator": "Bolt and Stellantis with the Métropole du Grand Paris",
+      "type": "Autonomous mobility service (planned pilot)",
+      "status": "announced",
+      "since": "2026-10-23",
+      "statusText": "Announced 23 Oct 2026 (trials planned from 2028)",
+      "fleet": null,
+      "fleetNote": "Not officially stated",
+      "note": "On 23 Oct 2026 the Métropole du Grand Paris, Bolt and Stellantis announced the “Greater Paris Autonomous Driving Living Lab”, a pilot submitted to the European Commission’s ADACities initiative. They plan to introduce autonomous mobility services by experimentation from 2028 in up to five municipalities in north-west Greater Paris, with an ambition to expand to around 30 municipalities by 2030 and to move towards commercial operations by 2030, subject to approvals. Bolt would lead service integration and deployment and Stellantis would provide vehicles; Pony.ai has been identified as a potential provider of the driving technology. The municipalities, vehicle numbers and dates have not been confirmed. No public-road testing has been announced.",
+      "sources": [
+        {
+          "label": "Stellantis press release, 23 Oct 2026",
+          "url": "https://www.media.stellantis.com/uk-en/corporate/press/metropole-du-grand-paris-bolt-and-stellantis-together-aim-to-bring-autonomous-vehicles-by-experimentation-to-greater-paris-from-2028"
+        },
+        {
+          "label": "Cities Today, 30 Nov 2026",
+          "url": "https://cities-today.com/greater-paris-teams-up-with-bolt-stellantis-for-autonomous-mobility-pilots/"
+        }
+      ],
+      "lastVerified": "2026-12-07"
     }
   ],
   "permits": {
     "label": "UK driverless passenger permits granted",
     "value": 0,
-    "asOf": "2026-11-30",
-    "note": "No automated passenger services (APS) permit has been announced. On 1 Oct 2026 Covington’s Global Policy Watch reported that permits for the first automated passenger services were “yet to be granted”, and that as of late September no operator had applied for a driverless permit. In an FOI response published on 4 Sep 2026, TfL said it had received no formal APS consent requests. On 9 Oct 2026 the London Assembly Transport Committee recommended that the power to issue APS permits in London be devolved to TfL when the full regulations are in place in 2027; these are recommendations, not new rules. On 14 Oct 2026 Transport for Greater Manchester told the Guardian that no applications had been made to operate driverless taxis in Greater Manchester. On 12 Oct 2026 the DfT said in a written answer that, where an automated passenger service resembles a taxi or private hire service, the local licensing authority must consent before a permit can be granted. Reporting on TfL’s 21 Oct 2026 evidence to the London Assembly, Highways Magazine said no vehicles are yet listed under the Automated Vehicles Act 2024. On 1 Nov 2026 the Guardian reported that the Mayor of London, Sadiq Khan, wants a cap on robotaxi numbers and more powers for TfL, which under current rules can only give or refuse consent. On 3 Nov 2026 the DfT answered written question 38069: since the APS pilot permitting scheme launched on 15 May 2026, no operators of bus-like services have applied for or been granted a permit, and the Department and its agencies continue to engage with prospective applicants. The answer covers bus-like services only. In a Westminster Hall debate on 25 Nov 2026, transport minister Justin Madders said that under the APS pilot scheme a taxi, private hire or bus-like service needs the consent of the relevant local licensing authority or franchising body, which will also be able to put a number on the automated vehicles in its area; further public consultations on the detailed regulatory framework are planned for early 2027, and the final statement of safety principles is expected to be laid before Parliament in 2027. We found no announcement of any APS permit as of 30 Nov 2026.",
+    "asOf": "2026-12-07",
+    "note": "No automated passenger services (APS) permit has been announced. On 1 Oct 2026 Covington’s Global Policy Watch reported that permits for the first automated passenger services were “yet to be granted”, and that as of late September no operator had applied for a driverless permit. In an FOI response published on 4 Sep 2026, TfL said it had received no formal APS consent requests. On 9 Oct 2026 the London Assembly Transport Committee recommended that the power to issue APS permits in London be devolved to TfL when the full regulations are in place in 2027; these are recommendations, not new rules. On 14 Oct 2026 Transport for Greater Manchester told the Guardian that no applications had been made to operate driverless taxis in Greater Manchester. On 12 Oct 2026 the DfT said in a written answer that, where an automated passenger service resembles a taxi or private hire service, the local licensing authority must consent before a permit can be granted. Reporting on TfL’s 21 Oct 2026 evidence to the London Assembly, Highways Magazine said no vehicles are yet listed under the Automated Vehicles Act 2024. On 1 Nov 2026 the Guardian reported that the Mayor of London, Sadiq Khan, wants a cap on robotaxi numbers and more powers for TfL, which under current rules can only give or refuse consent. On 3 Nov 2026 the DfT answered written question 38069: since the APS pilot permitting scheme launched on 15 May 2026, no operators of bus-like services have applied for or been granted a permit, and the Department and its agencies continue to engage with prospective applicants. The answer covers bus-like services only. In a Westminster Hall debate on 25 Nov 2026, transport minister Justin Madders said that under the APS pilot scheme a taxi, private hire or bus-like service needs the consent of the relevant local licensing authority or franchising body, which will also be able to put a number on the automated vehicles in its area; further public consultations on the detailed regulatory framework are planned for early 2027, and the final statement of safety principles is expected to be laid before Parliament in 2027. On 30 Nov 2026, answering written question HL5691 in the House of Lords, transport minister Lord Hendy of Richmond Hill said: “As of yet, no APS permits have been issued.” On 1 Dec 2026 the DfT published the Vehicle Certification Agency’s business plan for 2026 to 2027; one of its targets is for the VCA’s connected and automated vehicles team to be ready to support delivery of the automated vehicles piloting scheme on GB roads by March 2027, and Fleet News reported the VCA’s chief executive as saying the first applications for such trials may come this financial year. We found no announcement of any APS permit as of 7 Dec 2026.",
     "sources": [
       {
         "label": "Global Policy Watch (Covington), 1 Oct 2026",
@@ -847,6 +921,18 @@
       {
         "label": "Hansard: Driverless Road Vehicles: Regulation, 25 Nov 2026",
         "url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation"
+      },
+      {
+        "label": "UK Parliament written question HL5691, answered 30 Nov 2026",
+        "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/HL5691"
+      },
+      {
+        "label": "GOV.UK: VCA business plan 2026 to 2027, 1 Dec 2026",
+        "url": "https://www.gov.uk/government/speeches/vehicle-certification-agency-business-plan-for-2026-to-2027"
+      },
+      {
+        "label": "Fleet News, 2 Dec 2026",
+        "url": "https://www.fleetnews.co.uk/news/vca-ready-to-certify-self-driving-pilots-on-uk-roads-by-march-2027"
       },
       {
         "label": "DM News, 14 Oct 2026 (on the DfT’s 12 Oct written answer)",
@@ -871,6 +957,21 @@
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-07",
+      "title": "Weekly review: two new entries; no status changes; UK permit counter still 0",
+      "items": [
+        "No status changes to existing entries; all 26 existing entries re-checked against their sources on 7 Dec 2026.",
+        "Added: Bolt with Pony.ai and the City of Málaga, Spain (Announced, 2 Dec 2026). First vehicles are expected in the first quarter of 2027, starting with mapping and then supervised operation with safety operators on board; no date for passenger rides.",
+        "Added an entry we had missed: Bolt and Stellantis with the Métropole du Grand Paris (Announced, 23 Oct 2026). Trials are planned from 2028 in up to five municipalities in north-west Greater Paris; municipalities, vehicle numbers and dates have not been confirmed.",
+        "Hamburg (MOIA; HOCHBAHN HOLON): on 3 Dec 2026 MOIA said more than 1,000 people can now book its self-driving rides and that the ALIKE project has been extended to the end of June 2027. HOCHBAHN said all ten HOLON buses have arrived and that, if all goes to plan, its staff can ride from January 2027, followed by selected passengers (NDR). Both statuses unchanged.",
+        "Zagreb (Verne): tportal (3 Dec 2026, citing Jutarnji list) reported that the city’s proposed traffic rule would allow fully automated vehicles on public roads where motor traffic is permitted, with no street limits, vehicle cap or start date. Status unchanged.",
+        "UK rules: answering a Lords written question on 30 Nov 2026, the government said “As of yet, no APS permits have been issued.” The Vehicle Certification Agency’s 2026–27 business plan (published 1 Dec 2026) targets readiness to support the automated vehicles piloting scheme on GB roads by March 2027.",
+        "Europe: the European Commission published the results of its ADACities call on 4 Dec 2026 (39 expressions of interest from city-led partnerships for autonomous passenger services). The EU type-approval committee (TCMV) meets on 15 Dec 2026 with a possible vote on Tesla’s supervised driver-assistance system, which France said on 4 Dec it will support; this is Level 2 driver assistance, not self-driving. Spain’s DGT said more than 100 automated vehicles are testing under 17 authorisations (Expansión, 2 Dec 2026); the Madrid entries stay Announced.",
+        "We found no confirmed self-driving taxi or shuttle trials in York or Leeds; Manchester is still testing with safety drivers and no passengers. London (Pony.ai with Uber): still no confirmed start of testing. Oslo (Ruter): still no confirmed restart.",
+        "UK driverless passenger permits granted: still 0."
+      ]
+    },
     {
       "date": "2026-11-30",
       "title": "Weekly review: new Helsinki entry; no status changes; UK permit counter still 0",
