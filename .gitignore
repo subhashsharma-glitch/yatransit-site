@@ -1,6 +1,10 @@
 # Local-only files (not part of the published site)
 screenshots/
-_dev/
+# Other _dev helpers stay local; the tracker build script and the modules it imports are tracked
+_dev/*
+!_dev/build_tracker.py
+!_dev/build_news.py
+!_dev/news_content.py
 
 # OS / editor / tooling cruft
 .DS_Store
