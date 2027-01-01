@@ -74,6 +74,48 @@
     "https://globalpanchang.com/festivals/uk"
    ],
    "checked": "2026-11-01"
+  },
+  {
+   "id": "diwali",
+   "name": "Diwali",
+   "date": "2027-10-29",
+   "start": "2027-10-27",
+   "end": "2027-10-29",
+   "greeting": "Happy Diwali",
+   "line": "Wishing everyone a bright Festival of Lights.",
+   "icon": "diya",
+   "sources": [
+    "https://publicholidays.co.uk/diwali/"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "christmas",
+   "name": "Christmas",
+   "date": "2027-12-25",
+   "start": "2027-12-21",
+   "end": "2027-12-26",
+   "greeting": "Merry Christmas",
+   "line": "Wishing you a safe journey home this Christmas.",
+   "icon": "star",
+   "sources": [
+    "https://www.gov.uk/bank-holidays"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "new-year",
+   "name": "New Year",
+   "date": "2028-01-01",
+   "start": "2027-12-31",
+   "end": "2028-01-02",
+   "greeting": "Happy New Year",
+   "line": "Here’s to the road ahead in 2028.",
+   "icon": "spark",
+   "sources": [
+    "https://www.gov.uk/bank-holidays"
+   ],
+   "checked": "2027-01-01"
   }
  ]
 }
